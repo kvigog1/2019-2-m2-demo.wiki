@@ -1,8 +1,8 @@
 ## Especificación de Datos
 ### Fuente
-#### Tabla
-| -- |: --------------:| ---------:|
+### Tabla
 |Columna|tipo|Detalle|
+| -- |:--------------:|---------:|
 |ID|continuo|Id del alumno|
 |nombre|nomina1|nombre del alumno|
 |apellido|nomina1||
