@@ -8,7 +8,7 @@ La Escuela de Ingeniería de Computación y Sistemas de UPAO requiere el desarro
 5. xyz
 
 ## Objetivo General
-###Implementar un dashboard para gestión académica de la EICS-UPAO siguiendo la metodología CRISP-DM
+### Implementar un dashboard para gestión académica de la EICS-UPAO siguiendo la metodología CRISP-DM
 
 ## Objetivos Específicos
 * Implementar una solución PAAS para proyecto de ciencia de datos
